@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PİSLİK · Gizlilik politikası / Privacy policy</title>
+<link rel="stylesheet" href="okuma.css"></head><body><main>
+<h1>PİSLİK · Gizlilik politikası</h1>
+<nav><a href="#english" lang="en">Read in English</a> · <a href="hesap-silme.html">Hesap silme</a></nav>
+<section aria-labelledby="turkce"><h2 id="turkce">Türkçe</h2>
+<p>Son güncelleme <time>2026-11-22</time></p>
+<p><strong>Geliştirici:</strong> Mehdi Şah — iletişim: oakin45@gmail.com</p>
+<p>Oyunun çekirdeği <strong>çevrimdışı</strong> çalışır. Aşağıdaki durumlar dışında cihazınızdan
+veri çıkmaz.</p>
+<h3 id="cihaznzda-kalan-veriler">Cihazınızda kalan veriler</h3>
+<ul>
+<li>Oyun ilerlemesi (seviye, XP, deste, tema tercihi, ayarlar) <strong>cihazınızda</strong> saklanır.</li>
+<li>Son online maç/görev ödülünün tekrar verilmesini önleyen sınırlı, yerel ve
+rastgele işlem anahtarları cihazınızda saklanır; profil sunucusuna gönderilmez.</li>
+<li>Hesap veya arkadaş odası kullanırsanız imzalı <strong>bearer oturum jetonu</strong>,
+kullanıcı adınız ve açık masaya dönebilmek için oda kodu/oturum kimliği,
+koltuk, mevcut maç kimliği/sürümü ve gizli yeniden bağlanma anahtarı cihazın
+uygulamaya özel yerel deposunda saklanır. Native Android/iOS uygulamasında bu
+kayıt Android Keystore/iOS Keychain destekli şifreli SecureStore'dadır; web
+sürümünde tarayıcıda native güvenli depo karşılığı olmadığı için localStorage
+kullanılır. Odadan açıkça ayrılmak oda/dönüş
+kaydını; hesabı kalıcı silmek hem oda kaydını hem hesap jetonunu temizler.
+Yalnız odadan ayrılmak, sonraki çevrimiçi kullanımda oturumu sürdüren hesap
+jetonunu silmez.</li>
+<li>Analitiği açma/kapatma tercihiniz, rastgele ve hesapla bağlantısız takma adlı
+kurulum kimliği ve henüz
+gönderilmemiş en fazla 200 analitik olayı cihazınızda saklanır. Başarılı
+gönderimden sonra kuyruktaki kopyalar silinir.</li>
+<li>Normal kaldırmada genel uygulama verileri silinir. Ancak iOS Keychain'in
+işletim sistemi davranışı nedeniyle güvenli oturum kaydı, aynı paket kimliğiyle
+kaldırıp yeniden kurma sonrasında kalabilir. Hesabınızı/oturumunuzu bu cihazda
+kesin temizlemek için kaldırmadan önce uygulama içindeki <strong>HESABI SİL</strong> akışını
+kullanın; bu işlem yerel jeton/oda kaydını siler ve eski jetonu sunucuda da
+geçersiz kılar. Android uygulama yedeği kapalıdır; güvenli olmayan bazı yerel
+ayarlar/ilerleme platformun yedek davranışına göre geri gelebilir.</li>
+</ul>
+<h3 id="istege-bagl-hesap-ve-cevrimici-oyun">İsteğe bağlı hesap ve çevrimiçi oyun</h3>
+<p><strong>Hesap ve arkadaş odası özelliklerini kullanırsanız</strong>, bu özellikler kapsamında
+sunucuya şu veriler gider (aşağıdaki hesap-bağımsız analitik bundan ayrıdır):</p>
+<ul>
+<li><strong>Hesap:</strong> kayıt ve giriş sırasında kullanıcı adınızı ve şifrenizi HTTPS
+üzerinden sunucuya gönderirsiniz. Sunucu doğrulama için kullanıcı adınızı,
+her hesaba özel rastgele bir değer (tuz) ve scrypt şifre özetini saklar.</li>
+<li><strong>Oturum doğrulama:</strong> cihazda saklanan imzalı bearer jeton, hesap/profil
+isteklerinde ve çevrimiçi oda bağlantısının açılışında sunucuya gönderilir.
+Jeton sürelidir; hesap silinirse hesaba
+bağlı sunucu nonce'u değiştiği için eski jeton geçersiz olur.</li>
+<li><strong>Profil eşitleme:</strong> seviye, XP, oyun içi para, açılan kartlar/temalar.</li>
+<li><strong>Oda/maç:</strong> görünen adınız, oyun durumu ve yazdığınız sohbet mesajları odadaki
+diğer oyunculara iletilir. Başka oyuncuların elindeki kartlar size gösterilmez.</li>
+<li>Misafir olarak oynarken şifreli hesap açmanız gerekmez. Klasik online masada
+sunucu, kopan oyuncuların aynı ele dönebilmesi için oyun durumunu, koltukları
+ve koltuklarla ilişkili oyuncu kimliklerini diskte saklar. Bu, misafirler
+için de geçerlidir. Oda kimliği ile kullanım analitiği kimliği ayrıdır.</li>
+</ul>
+<p>Native uygulama önceki sürümdeki genel AsyncStorage oturum kaydını ilk güvenli
+okumada SecureStore'a taşır ve yalnız güvenli yazı başarılı olduktan sonra eski
+kopyayı siler. SecureStore kullanılamazsa sır genel depodan uygulamaya geri
+döndürülmez veya yeniden oraya yazılmaz. Web'de localStorage tarayıcı profiline
+erişebilen kişilerce okunabilir; ortak cihazda hesabı kalıcı silmeden web
+oturumunu açık bırakmayın.</p>
+<h3 id="kullanm-analitigi">Kullanım analitiği</h3>
+<p>Oyunu daha eğlenceli, kararlı ve kolay anlaşılır yapmak için birinci taraf
+analitik kullanırız:</p>
+<ul>
+<li>Toplanan: <strong>ekran adı</strong>, <strong>düğme etiketi</strong>, kurulum/oturum/eğitim/mod/maç/
+rövanş/davet/oda/görev/ödül/oyun parası/bağlantı/çökme/eğlence geri bildirimi gibi
+sabit olay kategorileri ve bunların sınırlı teknik özellikleri. Bu özellikler
+örneğin olayın başlangıç veya bitişi, seçilen mod, süre, insan/bot sayısı,
+sonuç ve isteğe bağlı 1–5 eğlence puanıdır. Çökme olaylarında yalnız genel
+hata türü ve uygulama aşaması alınır; hata mesajı ve çağrı yığını alınmaz.</li>
+<li>Her olayda istemci zamanı, uygulama sürümü, genel platform türü (Android,
+iOS veya web), rastgele, hesapla bağlantısız <strong>kurulum kimliği</strong> ve her
+açılışta değişen
+<strong>oturum kimliği</strong> bulunur.</li>
+<li>Kurulum kimliği uygulamanın kendi ürettiği rastgele bir değerdir; işletim
+sisteminin cihaz kimliği, reklam kimliği veya donanım seri numarası değildir.
+Hesabınız ve kullanıcı adınızla birleştirilmez.</li>
+<li><strong>Analitikte toplanmayan:</strong> kartlarınızın veya elinizin içeriği, oda kodu, sohbet/serbest
+metin, kullanıcı adı, ad-soyad, e-posta, konum, rehber, IP'den türetilmiş
+konum, cihaz kimliği ve reklam kimliği.</li>
+<li>Sunucu güvenliği ve hız sınırlaması için IP adresi bağlantı sırasında geçici
+olarak işlenebilir; analitik olayına veya kalıcı analitik dosyasına yazılmaz
+ve konum çıkarmak için kullanılmaz.</li>
+<li>Ham takma adlı olaylar en fazla <strong>90 gün</strong>, kurulum kimliğine geri bağlanamayan toplam
+sayaçlar en fazla <strong>24 ay</strong> saklanır; sonra silinir veya üzerine yazılır.</li>
+<li>Ayarlardan analitiği kapattığınızda yeni olay gönderilmez; gönderilmemiş
+kuyruk ve rastgele kurulum kimliği cihazdan silinir. Yeniden açarsanız yeni,
+ilişkisiz bir rastgele kimlik oluşturulur.</li>
+<li>Oyun ve ürün analitiği kayıtları <strong>satılmaz</strong> ve reklam hedeflemesi için paylaşılmaz.
+Android iç testinin 4 ve 5 kodlu sürümlerinde Google Mobile Ads, kişiselleştirilmemiş örnek reklam ister.
+Google bu isteklerde IP adresi, cihaz bilgileri, reklam etkileşimleri ve tanılama verileri işleyebilir.
+Neon deste hakkı ve el arası reklam kaydı cihazda saklanır. 3 kodlu Android paketi bu SDK'yı içermez.
+<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads veri açıklaması</a>.
+Üretimde seçilecek sunucu/barındırma sağlayıcısı,
+yalnız hizmeti çalıştırmak üzere geliştirici adına veri işleyen hizmet
+sağlayıcısı olabilir ve en az bu politikadaki korumalara tabi tutulur.
+<strong>Yayın ortamı kesinleşmeden mağazaya gönderim yapılmayacak; sağlayıcının adı
+ve geçerli alt işleyici bilgisi bu sayfaya eklenecektir.</strong></li>
+</ul>
+<h3 id="izinler">İzinler</h3>
+<p>Uygulama konum, kamera, mikrofon, rehber gibi hassas izinler istemez.</p>
+<h3 id="cocuklar">Çocuklar</h3>
+<p>13 yaş altı çocuklara yönelik değildir; bilerek çocuklardan veri toplanmaz.</p>
+<h3 id="haklarnz-silme">Haklarınız / silme</h3>
+<p>Hesabınızı uygulamadaki <strong>HESAP → HESABI SİL → EVET, KALICI SİL</strong> akışından
+kalıcı silebilirsiniz. Uygulamaya erişemiyorsanız kullanıcı adınızı belirterek
+oakin45@gmail.com adresine hesap silme talebi gönderebilirsiniz. Gizlilik
+haklarıyla ilgili diğer talepler için oakin45@gmail.com adresine yazabilirsiniz.
+Analitik kimliği hesapla bağlantılı olmadığından kullanıcı adına göre aranamaz;
+analitiği kapatmak cihazdaki kimliği ve gönderilmemiş kuyruğu siler, sunucudaki
+ham olaylar da en geç 90 günlük saklama süresinde otomatik silinir.</p>
+<p>Bu politika değişirse güncel sürüm bu sayfada yayımlanır.</p>
+
+</section>
+<section lang="en" aria-labelledby="english"><h2 id="english">PİSLİK privacy policy</h2>
+<p>Updated <time>2026-11-22</time> · <a href="hesap-silme.html#english">Delete your account</a> · <a href="#turkce" lang="tr">Türkçe</a></p>
+<p><strong>Developer:</strong> Mehdi Şah — contact: oakin45@gmail.com</p>
+<p>The core game runs <strong>offline</strong>. No data leaves your device except in the cases below.</p>
+<h3 id="stored-on-your-device">Stored on your device</h3>
+<ul>
+<li>Game progress (level, XP, deck, theme, settings) is stored <strong>on your device</strong>
+and general app data is normally removed when you uninstall the game. However,
+due to iOS Keychain behavior, the secure session record may remain after
+uninstalling and reinstalling under the same bundle ID. To clear the local
+session definitively, use <strong>DELETE ACCOUNT</strong> in the app before uninstalling;
+this removes the local token/room record and invalidates the old token on the
+server. Android app backup is disabled. Other non-secure settings or progress
+may still return according to platform backup behavior.</li>
+<li>A bounded set of local, random transaction keys prevents the latest online
+match/quest reward from being granted twice. These keys are not profile-synced.</li>
+<li>If you use an account or friend room, the app stores a signed <strong>bearer session
+token</strong>, your username, and the room code/session ID, seat, current match
+ID/version, and secret reconnection key needed to resume an open table in the
+app's local device storage. Native Android/iOS builds use encrypted SecureStore
+backed by Android Keystore/iOS Keychain; the web build uses localStorage because
+browsers have no equivalent native secure-storage facility. Explicitly leaving
+a room clears the room/resume
+record; permanently deleting the account clears both that record and the
+account token. Merely leaving a room does not remove the account token used
+to continue your session the next time you use online features.</li>
+<li>Your analytics opt-in/out preference, a random account-independent
+pseudonymous installation ID, and
+up to 200 analytics events awaiting delivery are stored on your device. Queued
+copies are removed after successful delivery.</li>
+</ul>
+<h3 id="optional-account-and-online-play">Optional account and online play</h3>
+<p>If you use <strong>an account or a friend room</strong>, those features send the following
+data to our server (the account-independent analytics below is separate):</p>
+<ul>
+<li><strong>Account:</strong> when you register or sign in, you send your username and password
+over HTTPS. For authentication, the server stores your username, a random
+per-account salt and a scrypt password hash.</li>
+<li><strong>Session authentication:</strong> the signed bearer token stored on the device is
+sent to the server for account/profile requests and when opening an online
+room connection. It expires; account
+deletion also changes the account-bound server nonce so the old token is invalid.</li>
+<li><strong>Profile sync:</strong> level, XP, in-game currency, unlocked cards/themes.</li>
+<li><strong>Room/match:</strong> your display name, game state, and chat messages you send are
+relayed to other players in that room. Other players' hands are never revealed to you.</li>
+<li>You can play as a guest without creating a password-protected account. In a
+classic online room the server saves the match state, seats and associated
+player identifiers to disk so you can return to the same hand after a
+disconnect. This also applies to guests. The room and usage-analytics
+identifiers are separate.</li>
+</ul>
+<p>On native builds, the app migrates a legacy AsyncStorage session record to
+SecureStore on the first secure read and removes the old copy only after the
+secure write succeeds. If SecureStore is unavailable, the secret is neither
+returned from nor written back to general storage. On web, localStorage can be
+read by someone with access to that browser profile; do not leave a web session
+open on a shared device without permanently deleting the account.</p>
+<h3 id="usage-analytics">Usage analytics</h3>
+<p>We use first-party analytics to make the game more enjoyable, reliable, and
+easier to understand:</p>
+<ul>
+<li>Collected: <strong>screen names</strong>, <strong>button labels</strong>, and fixed event categories for
+installation, session, tutorial, mode, match, rematch, invitation, room,
+quest, reward, virtual currency, disconnection, crash, and fun feedback. Their
+limited properties may include start/end state, selected mode, duration,
+human/bot counts, outcome, and an optional 1–5 fun rating. Crash events contain
+only a broad error type and app stage, never an error message or stack trace.</li>
+<li>Each event includes client time, app version, broad platform type (Android,
+iOS, or web), a random account-independent <strong>installation ID</strong>, and a <strong>session ID</strong>
+that changes on each app session.</li>
+<li>The installation ID is generated randomly by the app. It is not an operating
+system device identifier, advertising ID, or hardware serial number, and is
+not combined with your account or username.</li>
+<li><strong>Not collected in analytics:</strong> cards in your hand, room codes, chat or other free text,
+username, name, e-mail, location, IP-derived location, contacts, device
+identifiers, or advertising IDs.</li>
+<li>IP addresses may be processed transiently for server security and rate
+limiting. They are not written to analytics events or the persistent
+analytics file and are not used to derive location.</li>
+<li>Raw pseudonymous events are retained for no more than <strong>90 days</strong>. Aggregate
+counters that cannot be linked back to an installation are retained for no
+more than <strong>24 months</strong>, then deleted or overwritten.</li>
+<li>Turning analytics off in Settings stops new events and deletes the unsent
+queue and random installation ID from your device. Turning it on again creates
+a new, unrelated random ID.</li>
+<li>Gameplay and product analytics records are <strong>not sold</strong> or shared for ad targeting.
+Android internal test builds 4 and 5 use Google Mobile Ads to request non-personalized demo ads.
+Google may process IP addresses, device information, ad interactions and diagnostics for these requests.
+The Neon deck trial and hand-break record stay on the device. Android build 3 contains no ad SDK.
+<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads data disclosure</a>.
+The production server/hosting vendor
+may act only as a service provider processing data on the developer's behalf
+to operate the service, and must provide protections at least equivalent to
+this policy. <strong>The app will not be submitted before production hosting is
+selected; the provider and current subprocessors will then be named here.</strong></li>
+</ul>
+<h3 id="permissions">Permissions</h3>
+<p>The app requests no sensitive permissions (location, camera, microphone, contacts).</p>
+<h3 id="children">Children</h3>
+<p>Not directed at children under 13; no data is knowingly collected from children.</p>
+<h3 id="your-rights-deletion">Your rights / deletion</h3>
+<p>You can permanently delete your account through <strong>ACCOUNT → DELETE ACCOUNT →
+YES, DELETE PERMANENTLY</strong> in the app. If you cannot access the app, send an
+account-deletion request with your username to oakin45@gmail.com. For other
+privacy-rights requests, use the same address. Analytics
+IDs are not linked to usernames and therefore cannot be searched by account;
+turning analytics off deletes the local ID and unsent queue, while server-side
+raw events are automatically deleted within the 90-day retention period.</p>
+<p>If this policy changes, the current version will be published on this page.</p>
+
+</section></main></body></html>
