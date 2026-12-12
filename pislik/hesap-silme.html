@@ -1,36 +1,102 @@
 <!doctype html>
 <html lang="tr">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PİSLİK · Hesap silme / Delete account</title>
-<link rel="stylesheet" href="okuma.css">
+<title>PİSLİK · Hesap ve veri silme / Account and data deletion</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --page: #f8f4ea;
+  --ink: #142e30;
+  --link: #145f58;
+  --line: #9c784b;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --page: #102728; --ink: #fff2dc; --link: #99e1ca; --line: #c49e65; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1.06rem/1.7 system-ui, sans-serif; }
+main { max-width: 48rem; margin-inline: auto; padding: clamp(1.5rem, 5vw, 4rem) clamp(1.2rem, 5vw, 3rem) 5rem; }
+main::before { content: ""; display: block; width: 4rem; margin-bottom: 2rem; border-top: 3px solid var(--line); }
+h1, h2 { font-family: Georgia, serif; line-height: 1.12; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 6vw, 3.4rem); }
+h2 { font-size: 2rem; }
+h3 { line-height: 1.3; margin: 2rem 0 .4rem; }
+section + section { border-top: 1px solid var(--line); margin-top: 3rem; padding-top: 1rem; }
+li + li { margin-top: .4rem; }
+a { color: var(--link); text-underline-offset: .18em; overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+</style>
+</head>
+<body>
 <main>
-  <a href="#english" lang="en">Read in English</a>
-  <section aria-labelledby="turkce">
-    <h1 id="turkce">PİSLİK hesabını sil</h1>
-    <p>Uygulamayı kaldırdıysan da hesabının ve ona bağlı sunucu profilinin
-      silinmesini isteyebilirsin. Mesajına oyun içindeki kullanıcı adını yaz.
-      Şifreni ve giriş kodlarını kendine sakla.</p>
-    <p><a href="mailto:oakin45@gmail.com?subject=P%C4%B0SL%C4%B0K%20hesap%20silme">E-postayla hesap silme talebi oluştur</a></p>
-    <p>İletişim adresi <strong>oakin45@gmail.com</strong>. Uygulamaya
-      erişebiliyorsan Hesap ekranında <strong>Hesabı sil</strong> seçeneğine
-      dokun ve kalıcı silmeyi onayla.</p>
-    <p>Silme tamamlandığında hesaba ait sunucu profili kaldırılır ve eski
-      oturum geçersiz olur. Kullanım analitiği kullanıcı adına bağlı değildir.
-      Ham analitik olayları en fazla 90 gün saklanır.</p>
-  </section>
-  <section lang="en" aria-labelledby="english">
-    <h2 id="english">Delete your PİSLİK account</h2>
-    <p>You can request deletion of your account and its server profile even if
-      you have uninstalled the game. Include your in-game username in your
-      message. Keep your password and sign-in codes private.</p>
-    <p><a href="mailto:oakin45@gmail.com?subject=P%C4%B0SL%C4%B0K%20account%20deletion">Request account deletion by email</a></p>
-    <p>Contact <strong>oakin45@gmail.com</strong>. If you have access to
-      the app, open Account, select <strong>Delete account</strong> and
-      confirm permanent deletion.</p>
-    <p>Once deletion is complete, your server profile is removed and your old
-      session expires. Usage analytics are independent of your username.
-      Raw analytics events are retained for up to 90 days.</p>
-  </section>
+<h1>PİSLİK · Hesap ve veri silme</h1>
+<nav><a href="#english" lang="en">Read in English</a> · <a href="gizlilik.html">Gizlilik politikası</a></nav>
+<section aria-labelledby="turkce">
+<h2 id="turkce">Türkçe</h2>
+<p>Son güncelleme <time datetime="2026-12-12">12 Aralık 2026</time></p>
+<p>Geliştirici Mehdi Şah’a <a href="mailto:haymatlos.game@gmail.com">haymatlos.game@gmail.com</a> adresinden ulaşabilirsiniz.
+Google Play’deki Android dahili test sürümü 0.1.0 (Kod 24) bir hesap sunucusuna bağlanmaz.
+Karakter ve görünen ad seçtiğinizde profiliniz cihazınızda saklanır.</p>
+<h3>Maçlarımı koruyarak kullanım kaydını nasıl silerim?</h3>
+<p>Oyunun <strong>Gizlilik</strong> ekranında <strong>Hesaptan bağımsız kullanım verisi</strong> seçeneğini kapatın.
+Bu işlem cihazda bekleyen olayları ve rastgele kurulum kimliğini siler, yeni kayıtları durdurur.
+Maçlarınız, ödülleriniz ve ayarlarınız korunur.</p>
+<h3>Cihazdaki tüm oyun verilerini nasıl silerim?</h3>
+<p><strong>Bu işlem kayıtlı maçlarınızı, karakter tercihlerinizi, ilerlemenizi ve ödüllerinizi siler.
+Kod 24’te bunları sunucudan geri yükleyemeyiz.</strong></p>
+<p>Android’de Ayarlar → Uygulamalar → PİSLİK → Depolama yolunu izleyip <strong>Verileri temizle</strong>
+veya <strong>Depolama alanını temizle</strong> seçeneğini onaylayın. Menü adları telefona göre değişebilir.
+Yalnızca önbelleği temizlerseniz kayıtlarınız kalır. Oyunu kaldırmak da yerel kayıtları silebilir.</p>
+<h3>Daha önce bir oyun hesabı açtıysam ne yapmalıyım?</h3>
+<p>Sunucuya bağlı bir sürümde hesap açtıysanız uygulamayı kaldırmış olsanız bile hesap silme talebi gönderebilirsiniz.
+Oyun içindeki kullanıcı adınızı belirtin. Parola veya doğrulama kodu göndermeyin.</p>
+<p><a href="mailto:haymatlos.game@gmail.com?subject=P%C4%B0SL%C4%B0K%20hesap%20silme">Hesap silme e-postası hazırla</a></p>
+<p>İlgili sürümde hesabınıza erişebiliyorsanız <strong>Hesap → Hesabı sil</strong> yolunu izleyip kalıcı silmeyi
+onaylayabilirsiniz. Silme tamamlandığında hesap ve bağlı sunucu profili kaldırılır, eski oturum geçersiz olur.
+Cihazdaki yerel maçlar için yukarıdaki adımlar geçerlidir.</p>
+<p>Önceki bir sürümden sunucuya gönderilmiş kullanım kayıtları varsa bunlar kullanıcı adına bağlı olmadığından
+hesap adıyla aranamaz. Önceki saklama politikasına göre ham olaylar en fazla 90 gün, kurulumla
+ilişkilendirilemeyen toplamlar en fazla 24 ay tutulur. Kod 24 geliştiriciye kullanım kaydı göndermez.</p>
+<h3>Diğer veriler</h3>
+<p>Destek yazışmalarının silinmesi için geliştiriciye yazabilirsiniz. Uygulamadaki silme işlemleri
+Google’ın kendi hizmetlerinde işlediği verileri kapsamaz.
+<a href="https://myaccount.google.com/data-and-privacy?hl=tr">Google Hesabı veri ve gizlilik ayarlarını</a>
+ve <a href="gizlilik.html#reklamlar">reklam verilerine ilişkin açıklamayı</a> inceleyebilirsiniz.</p>
+</section>
+<section lang="en" aria-labelledby="english">
+<h2 id="english">PISLIK: Card Revolution · Account and data deletion</h2>
+<nav><a href="#turkce" lang="tr">Türkçe oku</a> · <a href="gizlilik.html#english">Privacy policy</a></nav>
+<p>Last updated <time datetime="2026-12-12">12 December 2026</time></p>
+<p>Contact the developer, Mehdi Şah, at <a href="mailto:haymatlos.game@gmail.com">haymatlos.game@gmail.com</a>.
+The Android internal test release 0.1.0 (build 24) on Google Play has no account server connection.
+Your character and display name are stored in a local profile on your device.</p>
+<h3>How can I remove usage records and keep my matches?</h3>
+<p>Open <strong>Privacy</strong> in the game and switch off <strong>Usage data without account identifiers</strong>.
+This deletes pending events and the random installation ID on your device and stops new logging.
+Your matches, rewards and settings stay intact.</p>
+<h3>How can I erase all game data on this device?</h3>
+<p><strong>This erases saved matches, character preferences, progress and rewards.
+We cannot restore them from a server in build 24.</strong></p>
+<p>In Android, go to Settings → Apps → PİSLİK → Storage. Select <strong>Clear data</strong> or
+<strong>Clear storage</strong> and confirm. Menu names vary by phone. Clearing the cache alone leaves your saves in place.
+Uninstalling the game can also remove local records.</p>
+<h3>What if I previously created a game account?</h3>
+<p>If you created an account in a version connected to a server, you can request deletion even after uninstalling.
+Include your in-game username. Keep passwords and verification codes private.</p>
+<p><a href="mailto:haymatlos.game@gmail.com?subject=P%C4%B0SL%C4%B0K%20account%20deletion">Draft an account deletion request</a></p>
+<p>If you can access your account in that version, open <strong>Account → Delete account</strong> and confirm permanent
+deletion. Once deletion is complete, the account and linked server profile are removed and the previous session is invalidated.
+For local matches, follow the device instructions above.</p>
+<p>Any usage events sent to a server by an earlier version cannot be looked up by username because they are independent
+of the account. Under the previous retention policy, raw events are kept for up to 90 days and aggregate counts
+that cannot be linked to an installation for up to 24 months. Build 24 does not send usage events to the developer.</p>
+<h3>Other data</h3>
+<p>Contact the developer to request deletion of support emails. In-app deletion does not cover data that Google processes
+in its own services. See your <a href="https://myaccount.google.com/data-and-privacy?hl=en">Google Account data and privacy settings</a>
+and <a href="gizlilik.html#ads">how ad data is handled</a>.</p>
+</section>
 </main>
+</body>
 </html>
