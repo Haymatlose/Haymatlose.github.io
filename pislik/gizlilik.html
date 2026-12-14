@@ -27,6 +27,12 @@ section + section { border-top: 1px solid var(--line); margin-top: 3rem; padding
 li + li { margin-top: .4rem; }
 a { color: var(--link); text-underline-offset: .18em; overflow-wrap: anywhere; }
 a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+main { overflow-wrap:anywhere }
+aside { margin:1.4rem 0; padding:1rem 1.2rem; border-inline-start:3px solid var(--line); background:color-mix(in srgb,var(--link) 7%,transparent) }
+aside p { margin:.25rem 0 }
+:target { scroll-margin-top:1.5rem }
+h3:target { text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:.22em }
+
 </style>
 </head>
 <body>
@@ -38,11 +44,14 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 <p>Son güncelleme <time datetime="2026-12-14">14 Aralık 2026</time></p>
 <p>PİSLİK’in geliştiricisi Mehdi Şah’a gizlilik, erişim, düzeltme ve silme talepleriniz için
 <a href="mailto:haymatlos.game@gmail.com">haymatlos.game@gmail.com</a> adresinden ulaşabilirsiniz.</p>
-<p>Bu açıklama Google Play’deki <strong>Android test sürümü 0.1.0 (Kod 27)</strong> için geçerlidir.
+<p>Bu açıklama Google Play’deki <strong>Android test sürümü 0.1.0 (Kod 28)</strong> için geçerlidir.
 Uygulamanın paket adı <bdi>com.mehdisah.pislik</bdi>. Klasik masada botlara karşı çevrimdışı oynayabilirsiniz.
 Bu sürümde hesap, profil eşitleme, arkadaş masaları ve oyun analitiği için bir oyun sunucusu bağlantısı yapılandırılmadı.
 Test reklamları için Google ile ağ bağlantısı kurulabilir.</p>
 
+<aside><p><strong>Veri sorumlusu · Mehdi Şah</strong></p>
+<p>Kullanım kaydını açmadan ve bildirim göndermeden oynayabilirsiniz. Kullanım kaydını kapatmak Google reklam bağlantılarını durdurmaz.</p>
+<p><a href="#aktarim">Yurt dışına aktarımlar</a> · <a href="#haklar">KVKK haklarınız</a> · <a href="hesap-silme.html#bildirim">Bildirim silme</a></p></aside>
 <h3 id="cihaznzda-kalan-veriler">Cihazınızdaki oyun kayıtları</h3>
 <p>Oyuna kaldığınız yerden dönmeniz için görünen adınız, karakteriniz, maçlarınız, kartlarınız, puanlarınız,
 ödülleriniz, deste ve tema tercihleriniz ile ayarlarınız cihazdaki uygulama alanında saklanır.
@@ -58,11 +67,11 @@ Cihazda en fazla 200 olay tutulur. Bunlar ekran ve düğme adlarını, öğretic
 maç süresini ve sonucunu, ödülleri, genel hata türünü ve verdiyseniz eğlence puanını içerebilir.
 Her kayıtta zaman, sürüm, platform ve rastgele oluşturulan kurulum ve oturum kimlikleri bulunur.
 Bu kayıtlar kullanıcı adını, elinizdeki kartları, sohbeti, oda kodunu veya reklam kimliğini içermez.</p>
-<p>Kod 27 bu kayıtları geliştiricinin sunucusuna göndermez. Uygulamanın <strong>Gizlilik</strong> ekranında
+<p>Kod 28 bu kayıtları geliştiricinin sunucusuna göndermez. Uygulamanın <strong>Gizlilik</strong> ekranında
 <strong>Hesaptan bağımsız kullanım verisi</strong> seçeneğini kapattığınızda yeni kayıt durur, cihazdaki olaylar ve
 kurulum kimliği silinir. Tekrar açarsanız yeni bir kimlik oluşturulur. Bu tercih Google reklam hizmetini yönetmez.</p>
 
-<h3 id="reklamlar">Kod 27’de test reklamları</h3>
+<h3 id="reklamlar">Kod 28’de test reklamları</h3>
 <p>Google Mobile Ads SDK’sı aracılığıyla kişiselleştirilmemiş örnek reklamlar istenir. Klasik maçın
 4. ve 8. elinden sonra bir geçiş reklamı görebilirsiniz. Maç sonunda ödüllü reklam izlemek isteğe bağlıdır.
 Oyun reklamı önceden hazırlayabildiği için izlemeyi seçmeden de Google’a istek gidebilir.</p>
@@ -74,14 +83,14 @@ toplayabilir ve paylaşabilir. Kullanılabilen bilgiler cihazınıza, sistem sü
 <li>Kilitlenme, açılış süresi, donma ve güç kullanımı gibi tanılama bilgileri.</li>
 <li>Uygulama grubu kimliği, erişilebildiği durumlarda Android reklam kimliği ve cihazda oturum açılmış hesaplarla ilgili kimlikler.</li>
 </ul>
-<p id="izinler">Kod 27 Android reklam kimliği (AD_ID), konum, kamera, mikrofon ve rehber izinlerini istemez.
+<p id="izinler">Kod 28 Android reklam kimliği (AD_ID), konum, kamera, mikrofon ve rehber izinlerini istemez.
 Google, reklam SDK’sından aktarılan verileri TLS ile şifrelediğini belirtir.
 <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=tr">SDK veri açıklamasını</a>,
 <a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google’ın verileri nasıl kullandığını</a>
 ve <a href="https://policies.google.com/technologies/retention?hl=tr">saklama ve silme politikasını</a> inceleyebilirsiniz.</p>
 
 <h3 id="reklam-tercihleri">Gelecekteki AdMob sürümü için plan</h3>
-<p><strong>Kod 27’de yalnızca test reklamları kullanılır.</strong> Gerçek reklamların etkinleştirileceği bir sürümde
+<p><strong>Kod 28’de yalnızca test reklamları kullanılır.</strong> Gerçek reklamların etkinleştirileceği bir sürümde
 Google’ın izin hizmetinin (UMP) reklam isteğinden önce tercih durumunuzu kontrol etmesi ve bölgenizde gerekiyorsa
 bir form göstermesi planlanıyor. Bu kontrol için Google’a bağlanılması ve seçimlerinizin cihazda saklanması gerekebilir.
 Tercih ekranının gerektiği durumlarda <strong>Ayarlar → Reklam gizliliği tercihleri</strong> üzerinden seçiminizi
@@ -100,6 +109,19 @@ kuralları geçerlidir. Bu sayfayı barındıran
 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" hreflang="en">GitHub Pages</a>
 güvenlik amacıyla ziyaretçilerin IP adreslerini kaydeder.</p>
 
+<h3 id="aktarim">Hangi bilgiler yurt dışına gider?</h3>
+<p>Oyun ve hizmet sağlayıcılar teknik verileri otomatik olarak alabilir. Bildirim metnini, ek bilgileri ve e-postayı siz gönderirsiniz. Türkiye’den kullandığınızda aşağıdaki işlemler yurt dışına veri aktarımı içerebilir.</p>
+<ul>
+<li><strong>Oyun içi destek.</strong> Supabase rapor veritabanı Frankfurt, Almanya’dadır. İsteği işleyen işlevler, ağ güvenliği ve hizmet günlükleri başka ülkelerde de işlenebilir. 30 günlük süre destek tablomuzdaki raporlar içindir. <a href="https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq" hreflang="en">Supabase veri bölgeleri</a>.</li>
+<li><strong>Google.</strong> Test reklamları sırasında yukarıda belirtilen teknik veriler, bize ayrıca e-posta yazarsanız adresiniz, mesajınız ve ekleriniz Google’ın yurt dışındaki altyapısında işlenebilir. <a href="https://policies.google.com/privacy/frameworks?hl=tr">Google’ın aktarım açıklaması</a>.</li>
+<li><strong>Bu sayfa.</strong> GitHub Pages bağlantı güvenliği için IP adresinizi yurt dışında işleyebilir. Bu sayfada rapor formu veya reklam bulunmaz.</li>
+</ul>
+<h3 id="dayanak">Verileri hangi gerekçeyle işliyoruz?</h3>
+<p>6698 sayılı Kanun kapsamında oyunun işlemesi için gerekli yerel kayıtlar sözleşmenin ifasına (m. 5/2-c), isteğe bağlı kullanım kaydı açık rızanıza (m. 5/1) dayanır. Tercihinizi Gizlilik ekranından geri alabilirsiniz. Hata ayıklama, destek ve kötüye kullanımın önlenmesinde haklarınıza zarar vermeyen meşru menfaat (m. 5/2-f), yasal başvurularda hukuki yükümlülük (m. 5/2-ç) esas alınır. Reklam güvenliğinde meşru menfaat, rıza gereken işlemlerde açık rıza esas alınır.</p>
+<p>Yurt dışına aktarım ayrıca Kanun’un 9. maddesine tabidir. Uygun güvencelerin doğrulanması sürüyor. Bu sayfayı okumanız veya kullanım kaydını açmanız yurt dışına aktarım için onay sayılmaz. Güncel bilgi için veri sorumlusuna ulaşabilirsiniz.</p>
+<h3 id="haklar">KVKK kapsamında haklarınız</h3>
+<p>11. madde uyarınca verilerinizin işlenip işlenmediğini, amacını, amaca uygun kullanımını ve yurt içi veya dışındaki alıcıları öğrenebilir, bilgi isteyebilirsiniz. Yanlış veya eksik verilerin düzeltilmesini, şartları oluştuğunda silinmesini ya da yok edilmesini ve bu işlemlerin alıcılara bildirilmesini talep edebilirsiniz. Yalnızca otomatik analiz sonucunda aleyhinize çıkan bir sonuca itiraz edebilir, hukuka aykırı işlemeden doğan zararınızın giderilmesini isteyebilirsiniz.</p>
+<p>Başvuru yolları ve süreler için <a href="hesap-silme.html#basvuru">başvuru bölümüne</a> bakın.</p>
 <h3 id="cocuklar">Çocuklar</h3>
 <p>Oyun 13 yaş altı çocuklara yönelik tasarlanmamıştır. Bir çocuğun verileriyle ilgili endişeniz varsa geliştiriciye yazabilirsiniz.</p>
 <h3 id="haklarnz-silme">Verilerinizi silme</h3>
@@ -115,11 +137,14 @@ Değişiklikler bu sayfada yayımlanır.</p>
 <p>Last updated <time datetime="2026-12-14">14 December 2026</time></p>
 <p>For privacy questions, access, correction or deletion requests, contact the developer, Mehdi Şah,
 at <a href="mailto:haymatlos.game@gmail.com">haymatlos.game@gmail.com</a>.</p>
-<p>This policy covers the <strong>Android test release 0.1.0 (build 27)</strong> of PİSLİK on Google Play.
+<p>This policy covers the <strong>Android test release 0.1.0 (build 28)</strong> of PİSLİK on Google Play.
 The package name is <bdi>com.mehdisah.pislik</bdi>. You can play Classic offline against bots.
 This build has no game server configured for accounts, profile sync, friends’ tables or gameplay analytics.
 Test ads may connect to Google.</p>
 
+<aside><p><strong>Data controller · Mehdi Şah</strong></p>
+<p>You can play without usage logging or sending a report. Turning off usage logging does not stop Google ad connections.</p>
+<p><a href="#transfers">International transfers</a> · <a href="#rights">Your rights</a> · <a href="hesap-silme.html#report">Report deletion</a></p></aside>
 <h3 id="data-on-your-device">Game data on your device</h3>
 <p>To let you resume play, the app stores your display name, character, matches, cards, scores, rewards,
 deck and theme choices and settings in its local storage. It also keeps records to prevent duplicate rewards
@@ -134,11 +159,11 @@ These may include screen names, button labels, tutorial steps, game mode, match 
 general error categories and any fun rating you submit. Each event includes a timestamp, app version, platform
 and random installation and session IDs. These records exclude usernames, cards in your hand, chat,
 room codes and advertising IDs.</p>
-<p>Build 27 does not send these records to the developer’s server. On the <strong>Privacy</strong> screen,
+<p>Build 28 does not send these records to the developer’s server. On the <strong>Privacy</strong> screen,
 turn off <strong>Usage data without account identifiers</strong> to stop logging and delete the local events and
 installation ID. Turning it back on generates a new ID. This switch does not control Google’s ad service.</p>
 
-<h3 id="ads">Test ads in build 27</h3>
+<h3 id="ads">Test ads in build 28</h3>
 <p>The app uses the Google Mobile Ads SDK to request non-personalized test ads. You may see an interstitial
 after hands 4 and 8 of a Classic match. Watching a rewarded ad after the match is optional.
 The game may preload ads, so a request may reach Google before you decide to watch.</p>
@@ -150,14 +175,14 @@ fraud prevention. Availability depends on your device, operating system and sett
 <li>Diagnostics such as crashes, launch time, freezes and power use.</li>
 <li>App set ID and, where available, Android advertising ID and identifiers related to signed-in accounts on your device.</li>
 </ul>
-<p id="permissions">Build 27 does not request the Android advertising ID (AD_ID), location, camera, microphone or
+<p id="permissions">Build 28 does not request the Android advertising ID (AD_ID), location, camera, microphone or
 contacts permissions. Google states that the ads SDK encrypts data in transit using TLS.
 See the <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">SDK data disclosure</a>,
 <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google uses data</a>
 and <a href="https://policies.google.com/technologies/retention?hl=en">its retention and deletion policy</a>.</p>
 
 <h3 id="ad-choices">Planned AdMob release</h3>
-<p><strong>Build 27 uses test ads only.</strong> In a future release with live ads, we plan to use Google’s
+<p><strong>Build 28 uses test ads only.</strong> In a future release with live ads, we plan to use Google’s
 User Messaging Platform (UMP) to check your privacy choices before requesting ads and show a form where required.
 This check may involve contacting Google and storing choices on your device. Where a privacy options screen is required,
 we plan to let you change your choices under <strong>Settings → Ad privacy choices</strong>.</p>
@@ -175,6 +200,19 @@ This page is hosted by
 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a>,
 which logs visitors’ IP addresses for security.</p>
 
+<h3 id="transfers">What information goes abroad?</h3>
+<p>The game and service providers can collect technical data automatically. You supply the report text, optional details and any email. When you use the game from Türkiye, the following can involve international transfers.</p>
+<ul>
+<li><strong>In-game support.</strong> Supabase hosts the report database in Frankfurt, Germany. Request processing, network security and service logs may involve other countries. The 30-day period applies to reports in our support table. <a href="https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq">Supabase data regions</a>.</li>
+<li><strong>Google.</strong> Google may process the technical data listed above for test ads abroad. If you separately email us, Google may also process your address, message and attachments abroad. <a href="https://policies.google.com/privacy/frameworks?hl=en">Google transfer information</a>.</li>
+<li><strong>This page.</strong> GitHub Pages may process your IP address abroad for security. This page contains no report form or advertising.</li>
+</ul>
+<h3 id="basis">Why we process data</h3>
+<p>Under Turkish Law No. 6698, essential local game records are processed to perform our contract (Art. 5/2-c). Optional usage logging relies on consent (Art. 5/1), which you can withdraw in Privacy. We rely on legitimate interests for troubleshooting, support and abuse prevention while protecting your rights (Art. 5/2-f), and on legal obligations for statutory requests (Art. 5/2-ç). Ad security relies on legitimate interests and we rely on consent where required.</p>
+<p>International transfers are separately subject to Article 9. Verification of safeguards is ongoing. Reading this page or enabling usage logging does not authorise international transfers. Contact the controller for current information.</p>
+<h3 id="rights">Your rights under Turkish law</h3>
+<p>Under Article 11, you may ask whether your data is processed, request details of its purpose and actual use and learn who receives it locally or abroad. You may request correction of incomplete or inaccurate data, deletion or destruction where applicable and notification of recipients. You may challenge adverse decisions based solely on automated processing and seek compensation for damage from unlawful processing.</p>
+<p>See <a href="hesap-silme.html#requests">requests and response times</a>.</p>
 <h3 id="children">Children</h3>
 <p>The game is not designed for children under 13. Please contact the developer with concerns about a child’s data.</p>
 <h3 id="your-rights-deletion">Deleting your data</h3>
