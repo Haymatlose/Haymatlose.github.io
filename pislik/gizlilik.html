@@ -35,11 +35,10 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 <nav><a href="#english" lang="en">Read in English</a> · <a href="hesap-silme.html">Hesap ve veri silme</a></nav>
 <section aria-labelledby="turkce">
 <h2 id="turkce">Türkçe</h2>
-<p>Son güncelleme <time datetime="2026-12-12">12 Aralık 2026</time></p>
+<p>Son güncelleme <time datetime="2026-12-14">14 Aralık 2026</time></p>
 <p>PİSLİK’in geliştiricisi Mehdi Şah’a gizlilik, erişim, düzeltme ve silme talepleriniz için
 <a href="mailto:haymatlos.game@gmail.com">haymatlos.game@gmail.com</a> adresinden ulaşabilirsiniz.</p>
-<p>Kod 24’te oyun içinden e-posta açtığınızda alıcı alanında eski adres görünebilir. Göndermeden önce alıcının <strong>haymatlos.game@gmail.com</strong> olduğunu kontrol edin.</p>
-<p>Bu açıklama Google Play’deki <strong>Android dahili test sürümü 0.1.0 (Kod 24)</strong> için geçerlidir.
+<p>Bu açıklama Google Play’deki <strong>Android test sürümü 0.1.0 (Kod 27)</strong> için geçerlidir.
 Uygulamanın paket adı <bdi>com.mehdisah.pislik</bdi>. Klasik masada botlara karşı çevrimdışı oynayabilirsiniz.
 Bu sürümde hesap, profil eşitleme, arkadaş masaları ve oyun analitiği için bir oyun sunucusu bağlantısı yapılandırılmadı.
 Test reklamları için Google ile ağ bağlantısı kurulabilir.</p>
@@ -54,16 +53,16 @@ Oyun kayıtlarını ve kendi kullanım verilerimizi satmıyor veya reklam hedefl
 Bu sürümde kayıtları sunucudan geri yükleyemeyiz. Yalnızca kullanım verilerini silmek için aşağıdaki ayarı kullanın.</p>
 
 <h3 id="kullanm-analitigi">Kullanım verilerini nasıl yönetirsiniz?</h3>
-<p>Oyun akışını ve hataları anlamaya yardımcı olan kullanım kaydı varsayılan olarak açıktır.
+<p>Oyun akışını ve hataları anlamaya yardımcı olan kullanım kaydı yeni kurulumda kapalıdır. Açmayı seçerseniz son 20 açık hamle de destek için geçici olarak bellekte tutulabilir.
 Cihazda en fazla 200 olay tutulur. Bunlar ekran ve düğme adlarını, öğretici adımlarını, oyun modunu,
 maç süresini ve sonucunu, ödülleri, genel hata türünü ve verdiyseniz eğlence puanını içerebilir.
 Her kayıtta zaman, sürüm, platform ve rastgele oluşturulan kurulum ve oturum kimlikleri bulunur.
 Bu kayıtlar kullanıcı adını, elinizdeki kartları, sohbeti, oda kodunu veya reklam kimliğini içermez.</p>
-<p>Kod 24 bu kayıtları geliştiricinin sunucusuna göndermez. Uygulamanın <strong>Gizlilik</strong> ekranında
+<p>Kod 27 bu kayıtları geliştiricinin sunucusuna göndermez. Uygulamanın <strong>Gizlilik</strong> ekranında
 <strong>Hesaptan bağımsız kullanım verisi</strong> seçeneğini kapattığınızda yeni kayıt durur, cihazdaki olaylar ve
 kurulum kimliği silinir. Tekrar açarsanız yeni bir kimlik oluşturulur. Bu tercih Google reklam hizmetini yönetmez.</p>
 
-<h3 id="reklamlar">Kod 24’te test reklamları</h3>
+<h3 id="reklamlar">Kod 27’de test reklamları</h3>
 <p>Google Mobile Ads SDK’sı aracılığıyla kişiselleştirilmemiş örnek reklamlar istenir. Klasik maçın
 4. ve 8. elinden sonra bir geçiş reklamı görebilirsiniz. Maç sonunda ödüllü reklam izlemek isteğe bağlıdır.
 Oyun reklamı önceden hazırlayabildiği için izlemeyi seçmeden de Google’a istek gidebilir.</p>
@@ -75,14 +74,14 @@ toplayabilir ve paylaşabilir. Kullanılabilen bilgiler cihazınıza, sistem sü
 <li>Kilitlenme, açılış süresi, donma ve güç kullanımı gibi tanılama bilgileri.</li>
 <li>Uygulama grubu kimliği, erişilebildiği durumlarda Android reklam kimliği ve cihazda oturum açılmış hesaplarla ilgili kimlikler.</li>
 </ul>
-<p id="izinler">Kod 24 Android reklam kimliği (AD_ID), konum, kamera, mikrofon ve rehber izinlerini istemez.
+<p id="izinler">Kod 27 Android reklam kimliği (AD_ID), konum, kamera, mikrofon ve rehber izinlerini istemez.
 Google, reklam SDK’sından aktarılan verileri TLS ile şifrelediğini belirtir.
 <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure?hl=tr">SDK veri açıklamasını</a>,
 <a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google’ın verileri nasıl kullandığını</a>
 ve <a href="https://policies.google.com/technologies/retention?hl=tr">saklama ve silme politikasını</a> inceleyebilirsiniz.</p>
 
 <h3 id="reklam-tercihleri">Gelecekteki AdMob sürümü için plan</h3>
-<p><strong>Kod 24’te yalnızca test reklamları kullanılır.</strong> Gerçek reklamların etkinleştirileceği bir sürümde
+<p><strong>Kod 27’de yalnızca test reklamları kullanılır.</strong> Gerçek reklamların etkinleştirileceği bir sürümde
 Google’ın izin hizmetinin (UMP) reklam isteğinden önce tercih durumunuzu kontrol etmesi ve bölgenizde gerekiyorsa
 bir form göstermesi planlanıyor. Bu kontrol için Google’a bağlanılması ve seçimlerinizin cihazda saklanması gerekebilir.
 Tercih ekranının gerektiği durumlarda <strong>Ayarlar → Reklam gizliliği tercihleri</strong> üzerinden seçiminizi
@@ -93,10 +92,9 @@ Seçimlerinize bağlı olarak sınırlı reklamlar gösterilebilir veya reklam g
 <a href="https://support.google.com/admob/answer/7676680?hl=tr">Google’ın reklam seçenekleri açıklaması</a>.</p>
 
 <h3 id="destek">Destek, paylaşım ve bu site</h3>
-<p>Hata bildirimi hazırlarsanız taslakta oyun sürümü, telefon modeli, Android sürümü, dil, tema, mod, el numarası ve
-Devrim durumu yer alabilir. E-posta uygulamanızı açmadan önce içeriği görebilirsiniz. Gönderirseniz adresinizi,
-mesajınızı ve eklerinizi Gmail üzerinden alırız. Bunları talebinizle ilgilenmek için gereken süre boyunca ve varsa
-yasal saklama yükümlülükleri süresince tutarız. Lütfen parola veya doğrulama kodu göndermeyin.</p>
+<p>Oyundan bir sorun veya öneri gönderirseniz konu, açıklama ve rastgele bildirim numarası HTTPS üzerinden Almanya’daki Supabase destek veritabanına iletilir. E-posta gerekmez. İsterseniz cihaz modeli, sistem ve oyun sürümü, dil, tema, oyun modu, el numarası ve Devrim durumu gibi teknik ayrıntıları veya son 20 açık hamleyi ayrı ayrı ekleyebilirsiniz. Açıklamanıza kişisel bilgi veya şifre yazmayın.</p>
+<p>Bildirimleri incelemek ve tekrarları bulmak için otomatik sınıflandırma ve haftalık özetler kullanıyoruz. Kötüye kullanımı sınırlamak için ağ adresinden günlük değişen bir özet üretilir. Rapor, seçilen ekler ve doğrulama özetleri 30 gün sonunda saatlik temizlikle silinir. Cihazdaki güvenli makbuzlarla son beş bildirimin durumunu elle sorgulayabilirsiniz. Menü, düzeltmeleri en fazla haftada bir otomatik kontrol eder. Sunucuya makbuz ve doğrulama kodu gönderilir. Okundu bilgisi cihazınızda kalır.</p>
+<p>Ayrıca bize e-posta gönderirseniz adresiniz, iletiniz ve ekleriniz Gmail üzerinden işlenir ve talebinizin gerektirdiği süre ve varsa yasal saklama süresi boyunca tutulur. Silme için <a href="hesap-silme.html#bildirim">bildirim silme adımlarını</a> inceleyin.</p>
 <p>Maç sonucunu paylaşmayı seçerseniz puanlar Android paylaşım ekranına aktarılır. Seçtiğiniz uygulamanın gizlilik
 kuralları geçerlidir. Bu sayfayı barındıran
 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" hreflang="en">GitHub Pages</a>
@@ -114,11 +112,10 @@ Değişiklikler bu sayfada yayımlanır.</p>
 <section lang="en" aria-labelledby="english">
 <h2 id="english">PISLIK: Card Revolution · Privacy policy</h2>
 <nav><a href="#turkce" lang="tr">Türkçe oku</a> · <a href="hesap-silme.html#english">Delete an account or data</a></nav>
-<p>Last updated <time datetime="2026-12-12">12 December 2026</time></p>
+<p>Last updated <time datetime="2026-12-14">14 December 2026</time></p>
 <p>For privacy questions, access, correction or deletion requests, contact the developer, Mehdi Şah,
 at <a href="mailto:haymatlos.game@gmail.com">haymatlos.game@gmail.com</a>.</p>
-<p>Build 24 may open your email app with an old address. Before sending, check that the recipient is <strong>haymatlos.game@gmail.com</strong>.</p>
-<p>This policy covers the <strong>Android internal test release 0.1.0 (build 24)</strong> of PİSLİK on Google Play.
+<p>This policy covers the <strong>Android test release 0.1.0 (build 27)</strong> of PİSLİK on Google Play.
 The package name is <bdi>com.mehdisah.pislik</bdi>. You can play Classic offline against bots.
 This build has no game server configured for accounts, profile sync, friends’ tables or gameplay analytics.
 Test ads may connect to Google.</p>
@@ -132,16 +129,16 @@ and repeated ads between hands. We do not sell game records or our usage data or
 We cannot restore them from a server in this build. To delete only usage records, use the setting below.</p>
 
 <h3 id="usage-analytics">Managing usage data</h3>
-<p>Usage logging is on by default to help understand gameplay and errors. The app keeps up to 200 events on your device.
+<p>Usage logging is off on a fresh install. If enabled, up to 20 public moves can also be held temporarily in memory for support. The app keeps up to 200 events on your device.
 These may include screen names, button labels, tutorial steps, game mode, match duration and outcome, rewards,
 general error categories and any fun rating you submit. Each event includes a timestamp, app version, platform
 and random installation and session IDs. These records exclude usernames, cards in your hand, chat,
 room codes and advertising IDs.</p>
-<p>Build 24 does not send these records to the developer’s server. On the <strong>Privacy</strong> screen,
+<p>Build 27 does not send these records to the developer’s server. On the <strong>Privacy</strong> screen,
 turn off <strong>Usage data without account identifiers</strong> to stop logging and delete the local events and
 installation ID. Turning it back on generates a new ID. This switch does not control Google’s ad service.</p>
 
-<h3 id="ads">Test ads in build 24</h3>
+<h3 id="ads">Test ads in build 27</h3>
 <p>The app uses the Google Mobile Ads SDK to request non-personalized test ads. You may see an interstitial
 after hands 4 and 8 of a Classic match. Watching a rewarded ad after the match is optional.
 The game may preload ads, so a request may reach Google before you decide to watch.</p>
@@ -153,14 +150,14 @@ fraud prevention. Availability depends on your device, operating system and sett
 <li>Diagnostics such as crashes, launch time, freezes and power use.</li>
 <li>App set ID and, where available, Android advertising ID and identifiers related to signed-in accounts on your device.</li>
 </ul>
-<p id="permissions">Build 24 does not request the Android advertising ID (AD_ID), location, camera, microphone or
+<p id="permissions">Build 27 does not request the Android advertising ID (AD_ID), location, camera, microphone or
 contacts permissions. Google states that the ads SDK encrypts data in transit using TLS.
 See the <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">SDK data disclosure</a>,
 <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google uses data</a>
 and <a href="https://policies.google.com/technologies/retention?hl=en">its retention and deletion policy</a>.</p>
 
 <h3 id="ad-choices">Planned AdMob release</h3>
-<p><strong>Build 24 uses test ads only.</strong> In a future release with live ads, we plan to use Google’s
+<p><strong>Build 27 uses test ads only.</strong> In a future release with live ads, we plan to use Google’s
 User Messaging Platform (UMP) to check your privacy choices before requesting ads and show a form where required.
 This check may involve contacting Google and storing choices on your device. Where a privacy options screen is required,
 we plan to let you change your choices under <strong>Settings → Ad privacy choices</strong>.</p>
@@ -170,10 +167,9 @@ You may see limited ads or no ads depending on your choices.
 See <a href="https://support.google.com/admob/answer/7676680?hl=en">Google’s guide to ad options</a>.</p>
 
 <h3 id="support">Support, sharing and this site</h3>
-<p>If you prepare a bug report, the draft can include your game version, phone model, Android version,
-language, theme, game mode, hand number and Revolution status. You can review it before opening your email app.
-If you send it, we receive your email address, message and attachments through Gmail. We retain them for as long as
-needed to handle your request and meet any legal retention obligations. Please keep passwords and verification codes private.</p>
+<p>Submitting a report or suggestion sends the topic, message and random report ID over HTTPS to our support database hosted by Supabase in Germany. No email address is required. You can separately include technical details such as phone model, system and game versions, language, theme, mode, hand number and Revolution status, or up to 20 recent public moves. Do not include personal details or passwords.</p>
+<p>We automatically classify reports and use weekly summaries to investigate issues and detect repeats. We derive a daily rotating hash from the network address to limit abuse. Hourly cleanup removes reports, optional details and verification hashes after 30 days. You can check the last five reports with secure receipts stored on your device. The menu checks for fixes at most weekly by sending the receipt ID and verification token. Read status stays on your device.</p>
+<p>If you separately contact us by email, Gmail processes your address, message and attachments for as long as necessary to handle your request and meet legal retention requirements. See <a href="hesap-silme.html#report">report deletion instructions</a>.</p>
 <p>If you share a match result, the game passes the scores to the Android share sheet. The privacy rules of your chosen app apply.
 This page is hosted by
 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a>,
